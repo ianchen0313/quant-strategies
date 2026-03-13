@@ -1,0 +1,4 @@
+finlab
+python-dotenv
+pandas
+numpy
